@@ -2,10 +2,11 @@ name: first-workflow
 on: workflow_dispatch
 jobs:
   first-job:
-  run-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: print greting
-        run: echo "hello world!"
+        run: echo "Hello world!"
       - name: print goodbye
-        run: echo "Done-bye"
+        run: echo "Done - Bye!"
+    
   
